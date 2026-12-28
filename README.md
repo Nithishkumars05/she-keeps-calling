@@ -6,7 +6,7 @@
 
 A free detective mystery for the browser. You're alone on the night shift in a phone repair shop when a drowned phone starts to ring, and a frightened woman begs you to help find her brother.
 
-**[Play Part 1](https://claude.ai/artifact/Rr4WdTfcfYtuqdfDE6TG7N)** (about 30 to 40 minutes, best with headphones)
+**[Play Part 1](https://nithishkumar01.itch.io/she-keeps-calling)** (about 30 to 40 minutes, best with headphones)
 
 | | |
 |---|---|
